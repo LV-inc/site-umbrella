@@ -1,0 +1,302 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: #000;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    overflow-x: hidden;
+}
+
+/* FUNDO */
+
+#particles-js{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    z-index: -1;
+}
+
+/* NAVBAR */
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 60px;
+
+    background: rgba(0,0,0,0.5);
+
+    border-bottom: 1px solid rgba(255,0,0,0.3);
+
+    backdrop-filter: blur(10px);
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo img{
+    width: 90px;
+    border-radius: 50%;
+
+    box-shadow:
+    0 0 10px red,
+    0 0 20px red,
+    0 0 40px red;
+}
+
+.logo h1{
+    color: white;
+    font-size: 28px;
+    letter-spacing: 3px;
+
+    text-shadow:
+    0 0 10px red,
+    0 0 20px red;
+}
+
+.logo span{
+    color: #999;
+    font-size: 12px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: red;
+
+    text-shadow:
+    0 0 10px red,
+    0 0 20px red;
+}
+
+/* HERO */
+
+header{
+    min-height: 100vh;
+}
+
+.hero-content{
+    height: 85vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding-left: 80px;
+
+    max-width: 850px;
+}
+
+.hero-content h2{
+    font-size: 70px;
+
+    color: red;
+
+    margin-bottom: 25px;
+
+    text-shadow:
+    0 0 10px red,
+    0 0 20px red,
+    0 0 40px red;
+}
+
+.hero-content p{
+    font-size: 22px;
+
+    color: #ccc;
+
+    line-height: 1.8;
+
+    margin-bottom: 40px;
+}
+
+/* BOTÃO */
+
+.btn{
+    width: fit-content;
+
+    padding: 15px 35px;
+
+    background: red;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+
+    box-shadow:
+    0 0 10px red,
+    0 0 20px red;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+
+    box-shadow:
+    0 0 20px red,
+    0 0 40px red;
+}
+
+/* SEÇÕES */
+
+section{
+    padding: 100px 80px;
+}
+
+.section-title h2{
+    color: red;
+
+    font-size: 45px;
+
+    margin-bottom: 40px;
+
+    text-shadow:
+    0 0 10px red,
+    0 0 20px red;
+}
+
+/* CARD */
+
+.card,
+.historia-box{
+
+    background: rgba(15,15,15,0.95);
+
+    border: 1px solid rgba(255,0,0,0.3);
+
+    border-radius: 15px;
+
+    padding: 40px;
+
+    box-shadow:
+    0 0 20px rgba(255,0,0,0.2);
+}
+
+.card p,
+.historia-box p{
+
+    color: #ccc;
+
+    line-height: 2;
+
+    margin-bottom: 25px;
+
+    font-size: 17px;
+}
+
+/* HISTÓRIA */
+
+.historia-box{
+    max-height: 700px;
+    overflow-y: auto;
+}
+
+/* SCROLL */
+
+.historia-box::-webkit-scrollbar{
+    width: 10px;
+}
+
+.historia-box::-webkit-scrollbar-track{
+    background: #111;
+}
+
+.historia-box::-webkit-scrollbar-thumb{
+    background: red;
+    border-radius: 10px;
+}
+
+/* FINAL */
+
+.final-text{
+    color: red !important;
+
+    font-size: 22px !important;
+
+    text-align: center;
+
+    margin-top: 50px;
+
+    text-shadow:
+    0 0 10px red,
+    0 0 20px red;
+}
+
+/* FOOTER */
+
+footer{
+    padding: 30px;
+
+    text-align: center;
+
+    border-top: 1px solid rgba(255,0,0,0.2);
+
+    background: rgba(0,0,0,0.8);
+}
+
+footer p{
+    color: #666;
+}
+
+/* RESPONSIVO */
+
+@media(max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    nav ul{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content{
+        padding: 40px;
+    }
+
+    .hero-content h2{
+        font-size: 45px;
+    }
+
+    .hero-content p{
+        font-size: 18px;
+    }
+
+    section{
+        padding: 60px 30px;
+    }
+
+    .logo{
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
